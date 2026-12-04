@@ -1,0 +1,15 @@
+{
+    "faction": "Neuro-Sama's Pixelers",
+    "contact": "xndnzedqkn or nagol12344 on Discord",
+    "templates": [
+        {
+            "name": "Smol Neuro and Evil Fumos",
+            "sources": [
+                "https://file.garden/aOcRgwH5a01gtoi-/SmallNeuroandEvilFumos.png"
+            ],
+            "x": 0,
+            "y": 0
+        }
+    ],
+    "whitelist": []
+}
